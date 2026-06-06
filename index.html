@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- ============================================================
+       META / SEO BÁSICO
+       ============================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#04070f" />
+
+  <title>DevZero | IA, Tecnologia e Soluções Digitais</title>
+  <meta name="description"
+        content="A DevZero oferece soluções com IA, desenvolvimento de sites, revisão de códigos, ABNT, monitoria, suporte tecnológico e projetos digitais. Fale conosco pelo WhatsApp." />
+  <meta name="keywords"
+        content="DevZero, soluções com IA, desenvolvimento de sites, revisão de código, revisão de textos, formatação ABNT, monitoria acadêmica, suporte tecnológico, peças de PC, projetos digitais, tecnologia" />
+  <meta name="author" content="DevZero" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Redes Sociais -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevZero" />
+  <meta property="og:title" content="DevZero | IA, Tecnologia e Soluções Digitais" />
+  <meta property="og:description"
+        content="Soluções com IA, desenvolvimento de sites, revisão de códigos, ABNT, monitoria, suporte tecnológico e projetos digitais." />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:image" content="assets/logo.svg" />
+  <meta property="og:image:alt" content="DevZero — Tecnologia. Inteligência. Soluções." />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="DevZero | IA, Tecnologia e Soluções Digitais" />
+  <meta name="twitter:description"
+        content="Soluções com IA, desenvolvimento de sites, revisão de códigos, ABNT, monitoria, suporte tecnológico e projetos digitais." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Fontes (display + corpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet" />
+
+  <!-- CSS principal -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Dados estruturados (SEO avançado) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "DevZero",
+    "slogan": "Tecnologia. Inteligência. Soluções.",
+    "description": "Empresa de tecnologia e soluções digitais que usa IA como apoio para desenvolvimento, revisão de código, projetos digitais e serviços acadêmicos.",
+    "sameAs": [
+      "https://instagram.com/devzero.oficial",
+      "https://github.com/JAOG1V1"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Fundo animado de partículas (preenchido via JS) -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- ============================================================
+       CABEÇALHO / NAVEGAÇÃO
+       ============================================================ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <!-- Logo -->
+      <a href="#hero" class="logo" aria-label="DevZero — página inicial">
+        <svg class="logo__mark" viewBox="0 0 40 40" width="34" height="34" aria-hidden="true">
+          <defs>
+            <linearGradient id="logoGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#22d3ee" />
+              <stop offset="100%" stop-color="#3b82f6" />
+            </linearGradient>
+          </defs>
+          <path d="M20 2 L35 11 V29 L20 38 L5 29 V11 Z"
+                fill="none" stroke="url(#logoGrad)" stroke-width="2.2" />
+          <text x="20" y="26" text-anchor="middle"
+                font-family="Space Grotesk, sans-serif" font-size="15"
+                font-weight="700" fill="url(#logoGrad)">0</text>
+        </svg>
+        <span class="logo__text">Dev<span class="logo__accent">Zero</span></span>
+      </a>
+
+      <!-- Navegação principal -->
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <a href="#sobre" class="nav__link">Sobre</a>
+        <a href="#servicos" class="nav__link">Serviços</a>
+        <a href="#como-funciona" class="nav__link">Como Funciona</a>
+        <a href="#projetos" class="nav__link">Projetos</a>
+        <a href="#contato" class="nav__link">Contato</a>
+        <a href="#" class="btn btn--small btn--primary nav__cta" data-whatsapp>Orçamento</a>
+      </nav>
+
+      <!-- Botão menu mobile -->
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================================================
+         1. HERO
+         ============================================================ -->
+    <section class="hero" id="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <span class="hero__badge reveal">⚡ Tecnologia. Inteligência. Soluções.</span>
+
+        <h1 class="hero__title reveal">
+          IA, Tecnologia e
+          <span class="text-gradient">Soluções Digitais</span>
+        </h1>
+
+        <p class="hero__subtitle reveal">
+          Desenvolvimento, projetos digitais, revisão de código e suporte tecnológico —
+          com inteligência artificial como apoio.
+        </p>
+
+        <div class="hero__actions reveal">
+          <a href="#" class="btn btn--primary btn--large" data-whatsapp>Solicitar orçamento</a>
+          <a href="#" class="btn btn--ghost btn--large" data-whatsapp>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor">
+              <path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.515 5.26l-.999 3.648 3.973-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+            </svg>
+            Falar no WhatsApp
+          </a>
+        </div>
+
+        <!-- Métricas/credibilidade -->
+        <ul class="hero__stats reveal" aria-label="Destaques da DevZero">
+          <li><strong>9</strong><span>Serviços</span></li>
+          <li><strong>IA</strong><span>Como apoio</span></li>
+          <li><strong>Rápido</strong><span>Atendimento</span></li>
+          <li><strong>100%</strong><span>Personalizado</span></li>
+        </ul>
+      </div>
+
+      <a href="#sobre" class="hero__scroll" aria-label="Rolar para baixo">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         2. SOBRE
+         ============================================================ -->
+    <section class="section" id="sobre">
+      <div class="container about">
+        <div class="about__text reveal">
+          <span class="eyebrow">Sobre a DevZero</span>
+          <h2 class="section__title">Tecnologia com propósito,<br />feita para pessoas.</h2>
+          <p>
+            A <strong>DevZero</strong> é uma empresa de tecnologia e soluções digitais. Usamos
+            <strong>inteligência artificial como apoio</strong> para criar soluções, desenvolver
+            e revisar código, organizar projetos e acelerar serviços digitais — sempre com
+            revisão humana e foco em qualidade.
+          </p>
+          <p class="about__muted">
+            Atendemos quem precisa de projetos, desenvolvimento, suporte tecnológico e serviços
+            digitais sob medida — do código ao acadêmico, do hardware ao digital.
+          </p>
+          <a href="#servicos" class="btn btn--primary">Ver serviços</a>
+        </div>
+
+        <div class="about__visual reveal">
+          <div class="about__card">
+            <div class="about__card-row"><span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span></div>
+            <pre class="about__code"><code><span class="c-key">const</span> devZero = {
+  <span class="c-prop">missao</span>: <span class="c-str">"Resolver com tecnologia"</span>,
+  <span class="c-prop">ia</span>: <span class="c-bool">true</span>,
+  <span class="c-prop">foco</span>: [<span class="c-str">"projetos"</span>, <span class="c-str">"suporte"</span>],
+  <span class="c-prop">entrega</span>: () =&gt; <span class="c-str">"no prazo ⚡"</span>
+};</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         3. SERVIÇOS
+         ============================================================ -->
+    <section class="section section--alt" id="servicos">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">O que fazemos</span>
+          <h2 class="section__title">Nossos Serviços</h2>
+          <p class="section__lead">Soluções completas para o seu projeto acadêmico, profissional ou digital.</p>
+        </div>
+
+        <div class="grid grid--cards">
+          <!-- Card de serviço (repetido) -->
+          <article class="card reveal">
+            <div class="card__icon">🤖</div>
+            <h3 class="card__title">Soluções com IA</h3>
+            <p class="card__desc">Usamos IA como apoio para automatizar tarefas, analisar dados e criar soluções inteligentes sob medida.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">💻</div>
+            <h3 class="card__title">Desenvolvimento de Sites</h3>
+            <p class="card__desc">Sites modernos, rápidos e responsivos — institucionais, landing pages e aplicações web.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">🧩</div>
+            <h3 class="card__title">Revisão e Suporte em Códigos</h3>
+            <p class="card__desc">Revisão, correção e otimização de código em diversas linguagens, com apoio de IA e boas práticas.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">📝</div>
+            <h3 class="card__title">Revisão de Textos</h3>
+            <p class="card__desc">Revisão ortográfica, gramatical e de clareza para textos acadêmicos e profissionais.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">📚</div>
+            <h3 class="card__title">Formatação ABNT</h3>
+            <p class="card__desc">Trabalhos acadêmicos formatados nas normas ABNT, com estrutura impecável.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">🎓</div>
+            <h3 class="card__title">Monitoria Acadêmica</h3>
+            <p class="card__desc">Apoio em disciplinas, dúvidas e projetos para estudantes de diversas áreas.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">⚙️</div>
+            <h3 class="card__title">Suporte Tecnológico</h3>
+            <p class="card__desc">Diagnóstico, manutenção e orientação técnica para resolver problemas com agilidade.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">🛒</div>
+            <h3 class="card__title">Eletrônicos e Peças de PC</h3>
+            <p class="card__desc">Indicação e fornecimento de componentes, montagem e upgrades de computadores.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">🚀</div>
+            <h3 class="card__title">Projetos Digitais</h3>
+            <p class="card__desc">Da ideia à entrega: planejamento e execução de projetos digitais sob medida, com IA como apoio.</p>
+          </article>
+        </div>
+
+        <div class="section__cta reveal">
+          <a href="#" class="btn btn--primary btn--large" data-whatsapp>Solicitar orçamento</a>
+          <a href="#projetos" class="btn btn--ghost btn--large">Conhecer projetos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4. PARA QUEM É
+         ============================================================ -->
+    <section class="section" id="para-quem">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Para quem é</span>
+          <h2 class="section__title">Feito para você</h2>
+          <p class="section__lead">Atendemos diferentes perfis com a mesma dedicação e qualidade.</p>
+        </div>
+
+        <div class="grid grid--audience">
+          <article class="card reveal">
+            <div class="card__icon">🎓</div>
+            <h3 class="card__title">Estudantes</h3>
+            <p class="card__desc">Monitoria, revisão de textos e formatação ABNT para trabalhos e projetos acadêmicos.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">💼</div>
+            <h3 class="card__title">Profissionais e autônomos</h3>
+            <p class="card__desc">Sites, presença digital e soluções que organizam e impulsionam o seu trabalho.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">🏢</div>
+            <h3 class="card__title">Pequenas empresas</h3>
+            <p class="card__desc">Desenvolvimento, automação com IA e suporte para crescer com tecnologia.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">🛠️</div>
+            <h3 class="card__title">Quem precisa de suporte</h3>
+            <p class="card__desc">Ajuda técnica, manutenção e orientação para resolver problemas de tecnologia.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. SERVIÇOS COM APOIO DE IA
+         ============================================================ -->
+    <section class="section section--alt" id="ia">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Inteligência aplicada</span>
+          <h2 class="section__title">Serviços com Apoio de IA</h2>
+          <p class="section__lead">
+            A inteligência artificial é nossa aliada: acelera e amplia o trabalho, mas nunca
+            substitui o cuidado humano. Toda entrega passa por revisão da nossa equipe.
+          </p>
+        </div>
+
+        <div class="grid grid--cards">
+          <article class="card reveal">
+            <div class="card__icon">⚡</div>
+            <h3 class="card__title">Mais velocidade</h3>
+            <p class="card__desc">A IA acelera pesquisas, rascunhos e tarefas repetitivas, encurtando prazos sem perder qualidade.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">🔍</div>
+            <h3 class="card__title">Mais qualidade</h3>
+            <p class="card__desc">Usamos IA para revisar código e textos, identificando erros antes da entrega final.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">🧠</div>
+            <h3 class="card__title">Mais soluções</h3>
+            <p class="card__desc">Combinamos IA com experiência humana para resolver problemas de forma criativa e eficiente.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         6. COMO FUNCIONA
+         ============================================================ -->
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Simples e direto</span>
+          <h2 class="section__title">Como Funciona</h2>
+          <p class="section__lead">Um processo claro, do primeiro contato até a entrega da solução.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step reveal">
+            <div class="step__num">1</div>
+            <h3 class="step__title">Você entra em contato</h3>
+            <p class="step__desc">Fale conosco pelo WhatsApp e conte o que você precisa.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step__num">2</div>
+            <h3 class="step__title">Analisamos sua necessidade</h3>
+            <p class="step__desc">Entendemos o objetivo e definimos a melhor abordagem.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step__num">3</div>
+            <h3 class="step__title">Definimos orçamento e prazo</h3>
+            <p class="step__desc">Você recebe uma proposta transparente, sem surpresas.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step__num">4</div>
+            <h3 class="step__title">Entregamos a solução</h3>
+            <p class="step__desc">Execução com qualidade e suporte do início ao fim.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7. TECNOLOGIAS UTILIZADAS
+         ============================================================ -->
+    <section class="section section--alt" id="tecnologias">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Ferramentas de ponta</span>
+          <h2 class="section__title">Tecnologias Utilizadas</h2>
+          <p class="section__lead">
+            Usamos ferramentas profissionais de IA e desenvolvimento para entregar mais
+            qualidade, segurança e velocidade.
+          </p>
+        </div>
+
+        <div class="grid grid--tech">
+          <article class="tech reveal">
+            <div class="tech__logo">🧠</div>
+            <h3 class="tech__name">Claude</h3>
+            <p class="tech__desc">IA avançada para análise, escrita e suporte ao desenvolvimento.</p>
+          </article>
+          <article class="tech reveal">
+            <div class="tech__logo">💬</div>
+            <h3 class="tech__name">ChatGPT</h3>
+            <p class="tech__desc">Apoio em ideias, automação e geração de conteúdo.</p>
+          </article>
+          <article class="tech reveal">
+            <div class="tech__logo">🐙</div>
+            <h3 class="tech__name">GitHub</h3>
+            <p class="tech__desc">Versionamento e colaboração em projetos de código.</p>
+          </article>
+          <article class="tech reveal">
+            <div class="tech__logo">🦊</div>
+            <h3 class="tech__name">GitLab</h3>
+            <p class="tech__desc">CI/CD e gerenciamento de repositórios profissionais.</p>
+          </article>
+          <article class="tech reveal">
+            <div class="tech__logo">🧰</div>
+            <h3 class="tech__name">VS Code</h3>
+            <p class="tech__desc">Ambiente de desenvolvimento moderno e produtivo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         8. DIFERENCIAIS
+         ============================================================ -->
+    <section class="section" id="diferenciais">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Por que a DevZero</span>
+          <h2 class="section__title">Nossos Diferenciais</h2>
+        </div>
+
+        <ul class="features">
+          <li class="feature reveal"><span class="feature__check">✓</span> Atendimento humano</li>
+          <li class="feature reveal"><span class="feature__check">✓</span> Soluções rápidas</li>
+          <li class="feature reveal"><span class="feature__check">✓</span> Uso de IA</li>
+          <li class="feature reveal"><span class="feature__check">✓</span> Qualidade</li>
+          <li class="feature reveal"><span class="feature__check">✓</span> Segurança</li>
+          <li class="feature reveal"><span class="feature__check">✓</span> Suporte personalizado</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         9. PROJETOS
+         ============================================================ -->
+    <section class="section section--alt" id="projetos">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Portfólio</span>
+          <h2 class="section__title">Nossos Projetos</h2>
+          <p class="section__lead">
+            Acompanhe nossos repositórios, códigos e soluções digitais publicados no GitHub.
+          </p>
+        </div>
+
+        <div class="projects reveal">
+          <div class="project-card">
+            <div class="project-card__icon">
+              <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor" aria-hidden="true">
+                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+              </svg>
+            </div>
+            <h3 class="project-card__title">Repositórios DevZero</h3>
+            <p class="project-card__desc">
+              Veja nossos projetos, códigos e soluções digitais open source e em desenvolvimento.
+            </p>
+            <a href="https://github.com/JAOG1V1" target="_blank" rel="noopener" class="btn btn--primary btn--large">
+              Ver GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         10. EM BREVE
+         ============================================================ -->
+    <section class="section" id="em-breve">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Novidades</span>
+          <h2 class="section__title">Em Breve</h2>
+          <p class="section__lead">Estamos sempre evoluindo. Veja o que está chegando na DevZero.</p>
+        </div>
+
+        <div class="grid grid--cards">
+          <article class="card card--soon reveal">
+            <span class="soon-badge">Em breve</span>
+            <div class="card__icon">🛍️</div>
+            <h3 class="card__title">Loja de eletrônicos</h3>
+            <p class="card__desc">Catálogo de peças e componentes de PC com compra facilitada.</p>
+          </article>
+          <article class="card card--soon reveal">
+            <span class="soon-badge">Em breve</span>
+            <div class="card__icon">📦</div>
+            <h3 class="card__title">Pacotes de serviços</h3>
+            <p class="card__desc">Planos mensais de suporte e desenvolvimento sob medida.</p>
+          </article>
+          <article class="card card--soon reveal">
+            <span class="soon-badge">Em breve</span>
+            <div class="card__icon">🤖</div>
+            <h3 class="card__title">Automações com IA</h3>
+            <p class="card__desc">Ferramentas próprias para automatizar tarefas do seu dia a dia.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         11. CONTATO
+         ============================================================ -->
+    <section class="section section--alt" id="contato">
+      <div class="container contact">
+        <div class="section__head reveal">
+          <span class="eyebrow">Vamos conversar</span>
+          <h2 class="section__title">Entre em Contato</h2>
+          <p class="section__lead">Escolha o canal que preferir. Respondemos rápido!</p>
+        </div>
+
+        <div class="grid grid--contact">
+          <a href="#" class="contact-card reveal" data-whatsapp>
+            <div class="contact-card__icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+                <path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.515 5.26l-.999 3.648 3.973-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+              </svg>
+            </div>
+            <h3 class="contact-card__title">WhatsApp</h3>
+            <p class="contact-card__desc">+55 44 99765-2368</p>
+          </a>
+
+          <a href="https://instagram.com/devzero.oficial" target="_blank" rel="noopener" class="contact-card reveal">
+            <div class="contact-card__icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+              </svg>
+            </div>
+            <h3 class="contact-card__title">Instagram</h3>
+            <p class="contact-card__desc">@devzero.oficial</p>
+          </a>
+
+          <a href="https://github.com/JAOG1V1" target="_blank" rel="noopener" class="contact-card reveal">
+            <div class="contact-card__icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+              </svg>
+            </div>
+            <h3 class="contact-card__title">GitHub</h3>
+            <p class="contact-card__desc">Veja nossos projetos</p>
+          </a>
+        </div>
+
+        <div class="contact__cta reveal">
+          <a href="#" class="btn btn--primary btn--xl" data-whatsapp>Solicitar orçamento</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       12. RODAPÉ
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#hero" class="logo">
+          <svg class="logo__mark" viewBox="0 0 40 40" width="30" height="30" aria-hidden="true">
+            <path d="M20 2 L35 11 V29 L20 38 L5 29 V11 Z"
+                  fill="none" stroke="url(#logoGrad)" stroke-width="2.2" />
+            <text x="20" y="26" text-anchor="middle"
+                  font-family="Space Grotesk, sans-serif" font-size="15"
+                  font-weight="700" fill="url(#logoGrad)">0</text>
+          </svg>
+          <span class="logo__text">Dev<span class="logo__accent">Zero</span></span>
+        </a>
+        <p class="footer__slogan">Tecnologia. Inteligência. Soluções.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Links do rodapé">
+        <h4 class="footer__title">Navegação</h4>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#como-funciona">Como Funciona</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="footer__contact">
+        <h4 class="footer__title">Contato</h4>
+        <p>Instagram: <a href="https://instagram.com/devzero.oficial" target="_blank" rel="noopener">@devzero.oficial</a></p>
+        <p>GitHub: <a href="https://github.com/JAOG1V1" target="_blank" rel="noopener">github.com/JAOG1V1</a></p>
+        <p>WhatsApp: <a href="#" data-whatsapp>+55 44 99765-2368</a></p>
+      </div>
+
+      <div class="footer__social">
+        <a href="#" data-whatsapp aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.515 5.26l-.999 3.648 3.973-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+        </a>
+        <a href="https://instagram.com/devzero.oficial" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+        <a href="https://github.com/JAOG1V1" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; 2026 DevZero. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante de WhatsApp -->
+  <a href="#" class="whatsapp-float" data-whatsapp aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.515 5.26l-.999 3.648 3.973-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+  </a>
+
+  <!-- JavaScript principal -->
+  <script src="js/script.js" defer></script>
+</body>
+</html>
